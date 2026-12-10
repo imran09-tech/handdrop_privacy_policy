@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy &amp; Data Protection — HandDrop | IMX E-SERVICES</title>
+    <meta name="description" content="Official Privacy Policy, Google Play Data Safety Disclosure, and Account Deletion Portal for HandDrop Customer, Seller, and Delivery Partner applications operated by IMX E-SERVICES (UDYAM-JH-09-0021693).">
+    <style>
+        :root {
+            --bg-primary: #ffffff;
+            --bg-subtle: #fafafa;
+            --text-primary: #111827;
+            --text-secondary: #4b5563;
+            --text-muted: #6b7280;
+            --border-hairline: #e5e7eb;
+            --accent: #0f766e;
+            --accent-hover: #115e59;
+            --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-sans);
+            font-size: 15px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: color 0.15s ease;
+        }
+
+        a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
+
+        /* Top Navigation Bar */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border-hairline);
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .header-inner {
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text-primary);
+            text-decoration: none !important;
+        }
+
+        .brand-mark {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            background: #111827;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .brand-title {
+            font-weight: 700;
+            font-size: 17px;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+        }
+
+        .brand-divider {
+            color: #d1d5db;
+            font-weight: 300;
+        }
+
+        .brand-sub {
+            font-size: 13px;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .nav-link-quiet {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+
+        .nav-link-quiet:hover {
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+
+        .btn-minimal {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 14px;
+            font-size: 13px;
+            font-weight: 500;
+            font-family: var(--font-sans);
+            border-radius: 6px;
+            border: 1px solid var(--border-hairline);
+            background: #ffffff;
+            color: var(--text-primary);
+            cursor: pointer;
+            transition: background 0.15s ease, border-color 0.15s ease;
+        }
+
+        .btn-minimal:hover {
+            background: var(--bg-subtle);
+            border-color: #d1d5db;
+            text-decoration: none;
+        }
+
+        .btn-solid {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 9px 16px;
+            font-size: 13px;
+            font-weight: 500;
+            font-family: var(--font-sans);
+            border-radius: 6px;
+            border: 1px solid #111827;
+            background: #111827;
+            color: #ffffff;
+            cursor: pointer;
+            transition: background 0.15s ease;
+        }
+
+        .btn-solid:hover {
+            background: #1f2937;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        /* Editorial Hero */
+        .hero {
+            padding: 56px 0 44px;
+            border-bottom: 1px solid var(--border-hairline);
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .hero h1 {
+            margin: 0 0 16px;
+            font-size: clamp(28px, 4vw, 40px);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            line-height: 1.18;
+            color: var(--text-primary);
+            max-width: 780px;
+        }
+
+        .hero-lead {
+            margin: 0 0 28px;
+            font-size: 16px;
+            line-height: 1.65;
+            color: var(--text-secondary);
+            max-width: 740px;
+        }
+
+        .meta-strip {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px 36px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-hairline);
+            font-size: 13px;
+        }
+
+        .meta-item span {
+            display: block;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 2px;
+        }
+
+        .meta-item strong {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        /* Main Two-Column Layout */
+        .layout-grid {
+            display: grid;
+            grid-template-columns: 240px 1fr;
+            gap: 56px;
+            padding: 48px 0 80px;
+            align-items: start;
+        }
+
+        /* Left Sidebar TOC */
+        .toc-sidebar {
+            position: sticky;
+            top: 88px;
+        }
+
+        .toc-label {
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin: 0 0 12px;
+        }
+
+        .toc-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            border-left: 1px solid var(--border-hairline);
+        }
+
+        .toc-list li a {
+            display: block;
+            padding: 6px 0 6px 14px;
+            margin-left: -1px;
+            font-size: 13px;
+            color: var(--text-secondary);
+            border-left: 2px solid transparent;
+            text-decoration: none;
+            transition: all 0.15s ease;
+        }
+
+        .toc-list li a:hover {
+            color: var(--text-primary);
+        }
+
+        .toc-list li a.active {
+            color: var(--text-primary);
+            font-weight: 600;
+            border-left-color: #111827;
+        }
+
+        /* Mobile Jump Select */
+        .mobile-nav {
+            display: none;
+            margin-bottom: 32px;
+        }
+
+        .mobile-nav select {
+            width: 100%;
+            padding: 10px 12px;
+            font-size: 14px;
+            font-family: var(--font-sans);
+            color: var(--text-primary);
+            background: #ffffff;
+            border: 1px solid var(--border-hairline);
+            border-radius: 6px;
+        }
+
+        /* Document Body Sections (No colored boxes, crisp hairline dividers) */
+        .doc-content {
+            max-width: 760px;
+        }
+
+        .policy-section {
+            padding-bottom: 40px;
+            margin-bottom: 40px;
+            border-bottom: 1px solid var(--border-hairline);
+            scroll-margin-top: 88px;
+        }
+
+        .policy-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .section-num {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-muted);
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .policy-section h2 {
+            margin: 0 0 16px;
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+        }
+
+        .policy-section h3 {
+            margin: 24px 0 8px;
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .policy-section p {
+            margin: 0 0 14px;
+            color: var(--text-secondary);
+        }
+
+        .policy-section ul, .policy-section ol {
+            margin: 0 0 16px;
+            padding-left: 20px;
+            color: var(--text-secondary);
+        }
+
+        .policy-section li {
+            margin-bottom: 8px;
+        }
+
+        .policy-section li strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        /* Subtle Left Accent Callout (Zero background fill, zero boundary box) */
+        .editorial-callout {
+            padding-left: 16px;
+            border-left: 2px solid #111827;
+            margin: 20px 0;
+        }
+
+        .editorial-callout p {
+            margin: 0 0 8px;
+            color: var(--text-primary);
+        }
+
+        /* Clean Key-Value Definition Grid */
+        .kv-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px 32px;
+            padding: 20px 0;
+            border-top: 1px solid var(--border-hairline);
+            border-bottom: 1px solid var(--border-hairline);
+            margin: 20px 0;
+        }
+
+        .kv-item label {
+            display: block;
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 3px;
+        }
+
+        .kv-item div {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        /* Clean Minimalist Data Table */
+        .table-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 13.5px;
+        }
+
+        th {
+            padding: 11px 12px;
+            font-weight: 600;
+            color: var(--text-primary);
+            border-bottom: 1px solid #111827;
+            white-space: nowrap;
+        }
+
+        td {
+            padding: 12px;
+            color: var(--text-secondary);
+            border-bottom: 1px solid var(--border-hairline);
+            vertical-align: top;
+        }
+
+        td strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        /* Role Filter Tabs (Minimal Underline Style) */
+        .filter-bar {
+            display: flex;
+            gap: 20px;
+            border-bottom: 1px solid var(--border-hairline);
+            margin: 16px 0 20px;
+        }
+
+        .filter-btn {
+            background: none;
+            border: none;
+            border-bottom: 2px solid transparent;
+            padding: 8px 2px;
+            margin-bottom: -1px;
+            font-family: var(--font-sans);
+            font-size: 13.5px;
+            font-weight: 500;
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .filter-btn:hover {
+            color: var(--text-primary);
+        }
+
+        .filter-btn.active {
+            color: var(--text-primary);
+            font-weight: 600;
+            border-bottom-color: #111827;
+        }
+
+        .role-block {
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border-hairline);
+        }
+
+        .role-block:last-of-type {
+            border-bottom: none;
+        }
+
+        /* Clean Form Controls (No colored container backgrounds) */
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin: 20px 0 16px;
+        }
+
+        .field-group label {
+            display: block;
+            font-size: 12.5px;
+            font-weight: 500;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+
+        .field-input {
+            width: 100%;
+            padding: 9px 12px;
+            font-size: 14px;
+            font-family: var(--font-sans);
+            color: var(--text-primary);
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            transition: border-color 0.15s ease;
+        }
+
+        .field-input:focus {
+            outline: none;
+            border-color: #111827;
+        }
+
+        .action-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .inline-config {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .feedback-note {
+            display: none;
+            margin-top: 14px;
+            padding-left: 12px;
+            border-left: 2px solid var(--accent);
+            font-size: 13.5px;
+            color: var(--text-primary);
+        }
+
+        /* Footer */
+        .site-footer {
+            border-top: 1px solid var(--border-hairline);
+            padding: 32px 0;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .footer-inner {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #111827;
+            color: #ffffff;
+            padding: 10px 16px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 500;
+            opacity: 0;
+            transform: translateY(12px);
+            pointer-events: none;
+            transition: all 0.2s ease;
+            z-index: 50;
+        }
+
+        .toast.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .layout-grid {
+                grid-template-columns: 1fr;
+                gap: 0;
+                padding-top: 28px;
+            }
+            .toc-sidebar {
+                display: none;
+            }
+            .mobile-nav {
+                display: block;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+            .brand-sub, .brand-divider, .hide-mobile {
+                display: none;
+            }
+        }
+
+        @media print {
+            .no-print { display: none !important; }
+            .layout-grid { grid-template-columns: 1fr; padding: 20px 0; }
+            .policy-section { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Minimal Sticky Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#scope" class="brand">
+                <div class="brand-mark" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                    </svg>
+                </div>
+                <span class="brand-title">HandDrop</span>
+                <span class="brand-divider">/</span>
+                <span class="brand-sub">Privacy &amp; Trust Center</span>
+            </a>
+
+            <div class="header-actions no-print">
+                <a href="#account-deletion" class="nav-link-quiet hide-mobile">Account Deletion</a>
+                <a href="#grievance" class="nav-link-quiet hide-mobile">Grievance Officer</a>
+                <button type="button" onclick="window.print()" class="btn-minimal">Print / PDF</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Editorial Header -->
+    <div class="hero">
+        <div class="container">
+            <span class="eyebrow">Legal &amp; Regulatory Compliance</span>
+            <h1>Privacy Policy &amp; Data Safety Disclosure</h1>
+            <p class="hero-lead">
+                This Privacy Policy outlines how <strong>IMX E-SERVICES</strong> collects, uses, stores, and protects personal data across the <strong>HandDrop</strong> food and grocery delivery ecosystem—comprising the <strong>HandDrop Customer</strong>, <strong>HandDrop Seller</strong>, and <strong>HandDrop Delivery Partner</strong> applications.
+            </p>
+
+            <div class="meta-strip">
+                <div class="meta-item">
+                    <span>Operating Entity</span>
+                    <strong>IMX E-SERVICES</strong>
+                </div>
+                <div class="meta-item">
+                    <span>Udyam Registration</span>
+                    <strong>UDYAM-JH-09-0021693</strong>
+                </div>
+                <div class="meta-item">
+                    <span>Effective Date</span>
+                    <strong>December 10, 2026</strong>
+                </div>
+                <div class="meta-item">
+                    <span>Grievance Contact</span>
+                    <strong>+91 8340249563</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Two-Column Content -->
+    <div class="container">
+        <div class="layout-grid">
+
+            <!-- Left Sticky Table of Contents -->
+            <aside class="toc-sidebar no-print" aria-label="Document Sections">
+                <p class="toc-label">Contents</p>
+                <ul class="toc-list">
+                    <li><a href="#scope" class="toc-link active">1. Entity &amp; Scope</a></li>
+                    <li><a href="#data-collected" class="toc-link">2. Information We Collect</a></li>
+                    <li><a href="#location-disclosure" class="toc-link">3. Location &amp; Background GPS</a></li>
+                    <li><a href="#data-usage" class="toc-link">4. How We Use Information</a></li>
+                    <li><a href="#third-party" class="toc-link">5. Third-Party SDKs</a></li>
+                    <li><a href="#data-safety" class="toc-link">6. Play Console Data Safety</a></li>
+                    <li><a href="#retention-rights" class="toc-link">7. Retention, Security &amp; Rights</a></li>
+                    <li><a href="#childrens-privacy" class="toc-link">8. Children's Privacy</a></li>
+                    <li><a href="#account-deletion" class="toc-link">9. Account &amp; Data Deletion</a></li>
+                    <li><a href="#grievance" class="toc-link">10. Grievance Officer &amp; Contact</a></li>
+                </ul>
+            </aside>
+
+            <!-- Document Main Body -->
+            <main class="doc-content">
+
+                <!-- Mobile Jump Menu -->
+                <div class="mobile-nav no-print">
+                    <select aria-label="Jump to section" onchange="if(this.value) location.hash = this.value;">
+                        <option value="#scope">1. Legal Entity &amp; Application Scope</option>
+                        <option value="#data-collected">2. Information We Collect (By Role)</option>
+                        <option value="#location-disclosure">3. Location &amp; Background Tracking Disclosure</option>
+                        <option value="#data-usage">4. How We Use Your Information</option>
+                        <option value="#third-party">5. Third-Party Services &amp; SDKs</option>
+                        <option value="#data-safety">6. Google Play Console Data Safety Summary</option>
+                        <option value="#retention-rights">7. Data Retention, Security &amp; DPDP Rights</option>
+                        <option value="#childrens-privacy">8. Children's Privacy</option>
+                        <option value="#account-deletion">9. Account &amp; Data Deletion Portal</option>
+                        <option value="#grievance">10. Grievance Officer &amp; Contact Information</option>
+                    </select>
+                </div>
+
+                <!-- Section 1 -->
+                <section id="scope" class="policy-section">
+                    <span class="section-num">01</span>
+                    <h2>Legal Entity &amp; Application Scope</h2>
+                    <p>
+                        <strong>IMX E-SERVICES</strong> (MSME Udyam Registration No. <strong>UDYAM-JH-09-0021693</strong>), operating from Meerut (Uttar Pradesh) and Mahagama, Godda (Jharkhand), India, owns and operates the <strong>HandDrop</strong> platform.
+                    </p>
+                    <p>
+                        This Privacy Policy applies uniformly to all digital properties and Android/iOS mobile applications published under our developer account:
+                    </p>
+                    <ul>
+                        <li><strong>HandDrop Customer App:</strong> Enables consumers to discover nearby grocery stores and restaurants, place orders, pay digitally, and track live deliveries.</li>
+                        <li><strong>HandDrop Seller App:</strong> Enables partnered merchants, kirana stores, and restaurants to manage product catalogs, storefront coordinates, incoming orders, and payouts.</li>
+                        <li><strong>HandDrop Delivery Partner App:</strong> Enables verified delivery executives to accept dispatch assignments, navigate pickup/drop routes, and complete doorstep deliveries.</li>
+                    </ul>
+                    <p>
+                        By registering an account or using any HandDrop application, you consent to the practices described in this policy in accordance with the <strong>Information Technology Act, 2000</strong>, the <strong>IT (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011</strong>, and India's <strong>Digital Personal Data Protection Act (DPDPA), 2023</strong>.
+                    </p>
+                </section>
+
+                <!-- Section 2 -->
+                <section id="data-collected" class="policy-section">
+                    <span class="section-num">02</span>
+                    <h2>Information We Collect</h2>
+                    <p>
+                        We collect only the personal and operational information strictly necessary to fulfill food and grocery deliveries, verify merchant and rider compliance, and maintain platform security.
+                    </p>
+
+                    <div class="filter-bar no-print" role="tablist">
+                        <button type="button" class="filter-btn active" onclick="filterRole('all', this)">All Roles</button>
+                        <button type="button" class="filter-btn" onclick="filterRole('customer', this)">Customer App</button>
+                        <button type="button" class="filter-btn" onclick="filterRole('seller', this)">Seller App</button>
+                        <button type="button" class="filter-btn" onclick="filterRole('rider', this)">Delivery Partner App</button>
+                    </div>
+
+                    <div class="role-block" data-role="customer seller rider">
+                        <h3>A. Account &amp; Authentication Information (All Apps)</h3>
+                        <ul>
+                            <li><strong>Identity &amp; Contact:</strong> Full name, mobile phone number, email address, and encrypted password credentials.</li>
+                            <li><strong>OTP &amp; Session Identifiers:</strong> Mobile numbers are verified via <strong>Firebase Authentication (OTP)</strong>, generating a unique Firebase UID and isolated role-scoped account tokens.</li>
+                            <li><strong>Device &amp; Diagnostic Data:</strong> Firebase Cloud Messaging (FCM) push tokens, device model, OS version, IP address, and crash logs to ensure reliable order alerts and app stability.</li>
+                        </ul>
+                    </div>
+
+                    <div class="role-block" data-role="customer">
+                        <h3>B. HandDrop Customer App Data</h3>
+                        <ul>
+                            <li><strong>Delivery Addresses &amp; Coordinates:</strong> Saved street addresses, landmarks, pin codes, and GPS coordinates for accurate doorstep delivery and hyperlocal store availability.</li>
+                            <li><strong>Order &amp; Payment Records:</strong> Cart items, dietary/delivery instructions, order history, and Razorpay transaction references. <em>We never store raw credit/debit card numbers or CVVs on our servers.</em></li>
+                        </ul>
+                    </div>
+
+                    <div class="role-block" data-role="seller">
+                        <h3>C. HandDrop Seller App Data (Merchants &amp; Restaurants)</h3>
+                        <ul>
+                            <li><strong>Business &amp; Regulatory KYC:</strong> Legal business/store name, proprietor government ID, <strong>FSSAI License</strong> number/certificate (mandatory for food &amp; grocery compliance), and <strong>GSTIN</strong> (where applicable).</li>
+                            <li><strong>Storefront Location &amp; Settlement Info:</strong> Exact store latitude/longitude pinned via our Seller Location Picker to compute delivery radius, plus bank account / UPI details for merchant payouts.</li>
+                        </ul>
+                    </div>
+
+                    <div class="role-block" data-role="rider">
+                        <h3>D. HandDrop Delivery Partner App Data</h3>
+                        <ul>
+                            <li><strong>Rider KYC &amp; Fleet Verification:</strong> Valid Driving License, Vehicle Registration Certificate (RC), government-issued photo ID, and live profile verification photo.</li>
+                            <li><strong>Telemetry &amp; Earnings Data:</strong> Active duty status ("Online" / "Offline"), real-time GPS route telemetry, delivery completion logs, and bank/UPI payout details.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Section 3 -->
+                <section id="location-disclosure" class="policy-section">
+                    <span class="section-num">03</span>
+                    <h2>Location &amp; Background Tracking Disclosure</h2>
+                    <p>
+                        Hyperlocal food and grocery logistics depend on accurate geographic coordinates across all three roles:
+                    </p>
+                    <ul>
+                        <li><strong>HandDrop Customer App:</strong> Collects foreground location (only while the app is open) to display nearby serviceable stores and auto-fill delivery addresses.</li>
+                        <li><strong>HandDrop Seller App:</strong> Collects storefront coordinates during store setup or address updates to map delivery zones.</li>
+                    </ul>
+
+                    <div class="editorial-callout">
+                        <p><strong>Prominent Disclosure — HandDrop Delivery Partner App (Background Location):</strong></p>
+                        <p>
+                            The <strong>HandDrop Delivery Partner App</strong> collects location data to enable nearby order dispatch, turn-by-turn navigation to stores and customers, accurate ETA calculation, and live order tracking for customers <strong>even when the app is closed or not in use (in the background)</strong>.
+                        </p>
+                        <p>
+                            Background location tracking operates <strong>strictly while a Delivery Partner is marked "Online / On-Duty" or actively fulfilling an order</strong>. Toggling status to <strong>"Offline"</strong> immediately stops all background GPS collection.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Section 4 -->
+                <section id="data-usage" class="policy-section">
+                    <span class="section-num">04</span>
+                    <h2>How We Use Your Information</h2>
+                    <ul>
+                        <li><strong>Order Fulfillment &amp; Dispatch:</strong> Connecting customer orders with partnered Sellers, assigning nearby Delivery Partners, and sharing live delivery status.</li>
+                        <li><strong>Identity Verification &amp; Safety:</strong> Authenticating users via OTP, verifying Seller FSSAI/business credentials and Rider Driving Licenses, and preventing fraudulent transactions.</li>
+                        <li><strong>Transactional Communications:</strong> Delivering real-time push notifications (via FCM), SMS, or WhatsApp alerts regarding order acceptance, pickup, delivery, and account security.</li>
+                        <li><strong>Payments, Refunds &amp; Settlements:</strong> Processing digital payments via Razorpay, issuing customer refunds, and settling payouts to Sellers and Delivery Partners.</li>
+                        <li><strong>Legal &amp; Tax Compliance:</strong> Generating GST-compliant invoices and maintaining statutory audit logs required under Indian law.</li>
+                    </ul>
+                </section>
+
+                <!-- Section 5 -->
+                <section id="third-party" class="policy-section">
+                    <span class="section-num">05</span>
+                    <h2>Third-Party Services &amp; SDKs</h2>
+                    <p>
+                        <strong>IMX E-SERVICES</strong> does not sell, rent, or monetize user personal data. We share data exclusively with vetted infrastructure partners required to operate the service:
+                    </p>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Service Provider</th>
+                                    <th>Purpose in HandDrop</th>
+                                    <th>Privacy Policy</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Google Firebase</strong><br>(Auth, FCM, Crashlytics)</td>
+                                    <td>Phone number OTP verification, real-time order push notifications, and crash diagnostics.</td>
+                                    <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Google Maps Platform</strong></td>
+                                    <td>Address autocomplete, geocoding, storefront pinning, distance matrix, and live rider navigation.</td>
+                                    <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Razorpay</strong></td>
+                                    <td>PCI-DSS Level 1 compliant processing of UPI, cards, net banking, and wallets.</td>
+                                    <td><a href="https://razorpay.com/privacy/" target="_blank" rel="noopener noreferrer">razorpay.com/privacy</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Section 6 -->
+                <section id="data-safety" class="policy-section">
+                    <span class="section-num">06</span>
+                    <h2>Google Play Console Data Safety Summary</h2>
+                    <p>
+                        The table below summarizes our data handling practices in alignment with the Google Play Console Data Safety section:
+                    </p>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Data Category</th>
+                                    <th>Data Types Collected</th>
+                                    <th>Purpose</th>
+                                    <th>Sold to Third Parties?</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Personal Info</strong></td>
+                                    <td>Name, Email, Phone Number, Delivery Address, KYC IDs (Sellers/Riders)</td>
+                                    <td>Account management, App functionality, Verification</td>
+                                    <td>No</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Location</strong></td>
+                                    <td>Approximate &amp; Precise Location (Foreground &amp; Rider Background)</td>
+                                    <td>Store discovery, Live order tracking, Route navigation</td>
+                                    <td>No</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Financial Info</strong></td>
+                                    <td>Purchase history, Razorpay payment IDs, Partner UPI/Bank details</td>
+                                    <td>Order checkout, Refunds, Partner settlements</td>
+                                    <td>No</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>App Info &amp; IDs</strong></td>
+                                    <td>Firebase UID, FCM Device Token, Crash &amp; performance logs</td>
+                                    <td>Push notifications, Security, Diagnostics</td>
+                                    <td>No</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Section 7 -->
+                <section id="retention-rights" class="policy-section">
+                    <span class="section-num">07</span>
+                    <h2>Data Retention, Security &amp; DPDP Act Rights</h2>
+                    <h3>Security Safeguards</h3>
+                    <p>
+                        All communications between HandDrop mobile apps and our backend APIs are encrypted in transit using <strong>HTTPS / TLS 1.2+</strong>. Passwords are stored using strong cryptographic hashing (Bcrypt/Argon2), authentication tokens are strictly isolated per user role, and KYC documents are stored in access-restricted environments.
+                    </p>
+                    <h3>Retention Schedule</h3>
+                    <p>
+                        Active profile data is retained while your account remains active. Upon account deletion, personal profile identifiers and active session/FCM tokens are permanently erased or anonymized within <strong>7 to 15 business days</strong>. Financial invoices, GST records, and completed transaction logs are retained for up to <strong>7 years</strong> solely to comply with Indian tax and statutory audit laws.
+                    </p>
+                    <h3>Your Rights Under India's DPDP Act, 2023</h3>
+                    <ul>
+                        <li><strong>Right to Access &amp; Correction:</strong> View and update your profile details, saved addresses, or partner documents at any time.</li>
+                        <li><strong>Right to Withdraw Consent &amp; Erasure:</strong> Revoke optional permissions (such as device location or notifications) via device settings or request full account deletion below.</li>
+                        <li><strong>Right to Grievance Redressal:</strong> Escalate any privacy concern directly to our designated Grievance Officer.</li>
+                    </ul>
+                </section>
+
+                <!-- Section 8 -->
+                <section id="childrens-privacy" class="policy-section">
+                    <span class="section-num">08</span>
+                    <h2>Children's Privacy</h2>
+                    <p>
+                        The HandDrop Customer, Seller, and Delivery Partner applications are strictly intended for users aged <strong>18 years and older</strong>. We do not knowingly collect personal data from minors. If we discover that an account belongs to an individual under 18, we will immediately deactivate the account and delete its personal records.
+                    </p>
+                </section>
+
+                <!-- Section 9: Account & Data Deletion Portal -->
+                <section id="account-deletion" class="policy-section">
+                    <span class="section-num">09</span>
+                    <h2>Account &amp; Data Deletion Policy</h2>
+                    <p>
+                        In compliance with Google Play's Account Deletion requirement, users across all HandDrop apps can request permanent deletion of their account and personal data through either method below:
+                    </p>
+                    <ol>
+                        <li><strong>In-App Self-Service:</strong> Open the HandDrop app &rarr; go to <strong>Profile / Settings</strong> &rarr; select <strong>Delete Account</strong> and confirm via OTP.</li>
+                        <li><strong>Web, Email, or WhatsApp Request:</strong> Submit the form below or contact us directly at <strong class="live-email-text">mdimran.handdrop@gmail.com</strong> or via WhatsApp/Phone at <strong>+91 8340249563</strong> with your registered phone number and app role.</li>
+                    </ol>
+
+                    <form onsubmit="dispatchDeletion(event, 'email')" class="no-print">
+                        <div class="form-grid">
+                            <div class="field-group">
+                                <label for="delIdentifier">Registered Mobile Number or Email</label>
+                                <input type="text" id="delIdentifier" class="field-input" required placeholder="e.g., +91 98XXXXXXXX or user@gmail.com">
+                            </div>
+                            <div class="field-group">
+                                <label for="delAppRole">Application Account</label>
+                                <select id="delAppRole" class="field-input">
+                                    <option value="HandDrop Customer App">HandDrop Customer App</option>
+                                    <option value="HandDrop Seller App">HandDrop Seller App</option>
+                                    <option value="HandDrop Delivery Partner App">HandDrop Delivery Partner App</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="action-row">
+                            <button type="submit" class="btn-solid">Submit Deletion via Email</button>
+                            <button type="button" onclick="dispatchDeletion(event, 'whatsapp')" class="btn-minimal">Send via WhatsApp (+91 8340249563)</button>
+                        </div>
+                        <div id="deletionStatus" class="feedback-note"></div>
+                    </form>
+                </section>
+
+                <!-- Section 10: Grievance Officer & Contact -->
+                <section id="grievance" class="policy-section">
+                    <span class="section-num">10</span>
+                    <h2>Grievance Officer &amp; Contact Information</h2>
+                    <p>
+                        In accordance with the Information Technology Act, 2000 and India's Digital Personal Data Protection Act, 2023, inquiries, data requests, or grievances may be directed to our Grievance &amp; Data Protection Officer:
+                    </p>
+
+                    <div class="kv-list">
+                        <div class="kv-item">
+                            <label>Legal Entity</label>
+                            <div>IMX E-SERVICES</div>
+                        </div>
+                        <div class="kv-item">
+                            <label>Udyam Registration Number</label>
+                            <div>UDYAM-JH-09-0021693</div>
+                        </div>
+                        <div class="kv-item">
+                            <label>Grievance Officer &amp; Proprietor</label>
+                            <div>Md Imran</div>
+                        </div>
+                        <div class="kv-item">
+                            <label>Official Phone &amp; WhatsApp</label>
+                            <div><a href="tel:+918340249563">+91 8340249563</a></div>
+                        </div>
+                        <div class="kv-item">
+                            <label>Operational Locations</label>
+                            <div>Meerut, Uttar Pradesh &amp; Mahagama, Godda, Jharkhand, India</div>
+                        </div>
+                        <div class="kv-item">
+                            <label>Official Gmail / Support Email</label>
+                            <div>
+                                <a href="mailto:mdimran.handdrop@gmail.com" class="live-email-link">mdimran.handdrop@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Inline Live Gmail Updater & Copy Utility -->
+                    <div class="no-print">
+                        <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 6px;">
+                            Need to display a different Gmail address before hosting or printing? Update it live below:
+                        </p>
+                        <div class="inline-config">
+                            <input type="email" id="customEmailInput" class="field-input" style="max-width: 280px;" value="mdimran.handdrop@gmail.com" aria-label="Official Support Gmail">
+                            <button type="button" onclick="applyCustomEmail()" class="btn-minimal">Update Gmail</button>
+                            <button type="button" onclick="copyContactEmail()" class="btn-minimal">Copy Email</button>
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+    </div>
+
+    <!-- Clean Minimal Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                &copy; 2026 <strong>IMX E-SERVICES</strong> (Udyam: UDYAM-JH-09-0021693) &bull; HandDrop Platform
+            </div>
+            <div>
+                Contact: +91 8340249563 &bull; <span class="live-email-text">mdimran.handdrop@gmail.com</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Subtle Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script>
+        let currentEmail = 'mdimran.handdrop@gmail.com';
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.add('visible');
+            clearTimeout(window.__toastTimer);
+            window.__toastTimer = setTimeout(() => {
+                toast.classList.remove('visible');
+            }, 2800);
+        }
+
+        function applyCustomEmail() {
+            const val = document.getElementById('customEmailInput').value.trim();
+            if (!val || !val.includes('@')) {
+                showToast('Please enter a valid Gmail address.');
+                return;
+            }
+            currentEmail = val;
+            document.querySelectorAll('.live-email-text').forEach(el => {
+                el.textContent = currentEmail;
+            });
+            document.querySelectorAll('.live-email-link').forEach(el => {
+                el.textContent = currentEmail;
+                el.href = 'mailto:' + currentEmail;
+            });
+            showToast('Updated official Gmail to ' + currentEmail);
+        }
+
+        function copyContactEmail() {
+            const temp = document.createElement('input');
+            temp.value = currentEmail;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            showToast('Copied ' + currentEmail + ' to clipboard');
+        }
+
+        function filterRole(role, btnEl) {
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            btnEl.classList.add('active');
+
+            document.querySelectorAll('.role-block').forEach(block => {
+                const roles = block.getAttribute('data-role').split(' ');
+                block.style.display = (role === 'all' || roles.includes(role)) ? 'block' : 'none';
+            });
+        }
+
+        function dispatchDeletion(e, channel) {
+            if (e) e.preventDefault();
+            const identifierInput = document.getElementById('delIdentifier');
+            const identifier = identifierInput.value.trim();
+            if (!identifier) {
+                identifierInput.focus();
+                showToast('Please enter your registered mobile number or email.');
+                return;
+            }
+
+            const appRole = document.getElementById('delAppRole').value;
+            const today = new Date().toISOString().split('T')[0];
+            const statusBox = document.getElementById('deletionStatus');
+
+            const messageText =
+                `Hello HandDrop Privacy Team (IMX E-SERVICES),\n\n` +
+                `I request the permanent deletion of my HandDrop account and associated personal data under Google Play Data Safety guidelines and India's DPDP Act, 2023.\n\n` +
+                `Registered Mobile / Email: ${identifier}\n` +
+                `Application: ${appRole}\n` +
+                `Request Date: ${today}`;
+
+            if (channel === 'whatsapp') {
+                const waUrl = `https://wa.me/918340249563?text=${encodeURIComponent(messageText)}`;
+                statusBox.style.display = 'block';
+                statusBox.innerHTML = `Opening WhatsApp to send your deletion request for <strong>${identifier}</strong> (${appRole}) to <strong>+91 8340249563</strong>. <a href="${waUrl}" target="_blank" rel="noopener noreferrer">Open WhatsApp directly &rarr;</a>`;
+                window.open(waUrl, '_blank', 'noopener,noreferrer');
+            } else {
+                const subject = encodeURIComponent(`Account & Data Deletion Request - ${appRole}`);
+                const mailUrl = `mailto:${currentEmail}?subject=${subject}&body=${encodeURIComponent(messageText)}`;
+                statusBox.style.display = 'block';
+                statusBox.innerHTML = `Opening your email client to send your deletion request for <strong>${identifier}</strong> (${appRole}) to <strong>${currentEmail}</strong>. <a href="${mailUrl}">Click here if mail did not open &rarr;</a>`;
+                window.location.href = mailUrl;
+            }
+        }
+
+        // Scrollspy for left sidebar TOC
+        const sections = document.querySelectorAll('.policy-section');
+        const tocLinks = document.querySelectorAll('.toc-link');
+
+        window.addEventListener('scroll', () => {
+            let currentId = '';
+            sections.forEach(sec => {
+                if (window.scrollY >= sec.offsetTop - 120) {
+                    currentId = sec.id;
+                }
+            });
+            if (currentId) {
+                tocLinks.forEach(link => {
+                    link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
